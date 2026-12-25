@@ -87,24 +87,16 @@ h2 {
 
 h2 + p { max-width: 75ch; }
 
-.cards, .steps, .team, .info, .split {
+.steps, .team, .info, .split {
   display: grid;
   gap: 20px;
 }
 
-.cards { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); margin-top: 24px; }
-
-.card, .steps li, .team li, .info .section {
+.steps li, .team li, .info .section {
   background: #fff;
   border-radius: 16px;
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.07);
 }
-
-.card { padding: 28px; text-align: center; transition: transform 0.2s; }
-
-.card:hover { transform: translateY(-6px); }
-
-.icon { font-size: 2.6rem; }
 
 .split { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); align-items: center; }
 
@@ -161,5 +153,5 @@ footer { padding: 24px; text-align: center; background: var(--ink); color: #fff;
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .button, .card { transition: none; }
+  .button { transition: none; }
 }
