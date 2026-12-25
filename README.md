@@ -1,6 +1,6 @@
-# SA Planning: School Visit Project
+# MYP Service as Action: School Visit Project
 
-A simple static website (HTML and CSS) about our visit to Remera Catholique Primary School in Kimironko, Kigali.
+A simple static website (HTML and CSS) for our MYP Service as Action project at Remera Catholique School in Kimironko, Kigali.
 
 ## Deploy to Vercel
 
